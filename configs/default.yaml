@@ -1,0 +1,30 @@
+# Default configuration for pellet-psd
+segmenter:
+  backend: rfdetr            # rfdetr | watershed
+  weights: null             # path to fine-tuned RF-DETR-Seg checkpoint
+  size: medium              # nano|small|medium|large|xlarge|2xlarge
+  threshold: 0.5
+  class_id: null
+  watershed:
+    min_distance: 7
+    min_area: 40
+    block_size: 51
+    C: -5
+
+calibration:
+  method: identity          # identity | field_width | reference_object | camera_geometry
+  field_width_mm: null      # e.g. 250.0  (real width the frame covers)
+  image_width_px: 720
+  reference_known_mm: null  # e.g. 20.0
+  reference_measured_px: null
+
+pipeline:
+  use_roi: true             # measure only sharp (in-focus) tiles
+  min_visibility: 0.35      # drop pellets seen below this fraction
+  exclude_border: true      # standard stereological edge exclusion
+  occlusion_correction: true
+
+video:
+  stride: 5                 # process 1 of every N frames
+  max_frames: null
+  track: true               # dedup the same pellet across frames

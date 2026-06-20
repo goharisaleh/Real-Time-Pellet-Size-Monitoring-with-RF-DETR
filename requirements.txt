@@ -1,0 +1,12 @@
+# Core (pipeline runs today on the watershed baseline with just these)
+numpy>=1.24
+opencv-python>=4.8
+matplotlib>=3.7
+pyyaml>=6.0
+
+# Primary model: RF-DETR-Seg (Apache-2.0). Python>=3.10; GPU to fine-tune.
+rfdetr>=1.0
+supervision>=0.24
+
+# Optional: SAM2 auto-labelling to bootstrap COCO annotations
+# sam2

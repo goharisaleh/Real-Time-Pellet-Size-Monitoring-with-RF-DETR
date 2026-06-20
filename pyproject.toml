@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pellet-psd-rfdetr"
+version = "0.1.0"
+description = "Pellet size & Size-Distribution-Profile (SDP) from video via RF-DETR-Seg instance segmentation with occlusion handling"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "opencv-python>=4.8", "matplotlib>=3.7", "pyyaml>=6.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
