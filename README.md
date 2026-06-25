@@ -8,8 +8,7 @@ This is the **RF-DETR** edition. A YOLO26 edition with an identical measurement
 core lives in a separate repo (`pellet-psd-yolo26`) so you can A/B the two models
 on the same footage.
 
-![Annotated frame](assets/demo_output/annotated_frame.jpg)
-![SDP plot](assets/demo_output/sdp.png)
+
 
 > Demo images are the **watershed baseline** on one in-focus frame (275 particles)
 > — proof the pipeline runs with zero training. The blurred falling curtain at the
